@@ -12,9 +12,9 @@
 </div>
 
 ```text
-+----------------------------------------------------------------------+
-| 9 pages  ·  prerendered  ·  3 small client components  ·  0 trackers |
-+----------------------------------------------------------------------+
++-----------------------------------------------------------------------+
+| 11 pages  ·  prerendered  ·  3 small client components  ·  0 trackers |
++-----------------------------------------------------------------------+
 ```
 
 ## `❯ cat about.txt`
@@ -27,12 +27,12 @@ set in Inter, so it stays comfortable to read.
 Take what's useful: ASCII art drawn as SVG, a CSS-only projects explorer, and project pages that render each
 repo's README with no token.
 
-| Section         | What's in it                                                                                  |
-| --------------- | --------------------------------------------------------------------------------------------- |
-| **hero**        | Block-letter banner, Rex the hexapod in voxels, the headline and one call to action           |
-| **01 shipping** | Live products with real screenshots: Hinata Farm, REEF64, G22, Rex, Desloper, Age of Potatoes |
-| **02 work**     | Career as a `git log`: roles and outcomes, PepsiCo named                                      |
-| **03 projects** | An editor-style explorer: a `tree` of the other open-source repos                             |
+| Section         | What's in it                                                                                                   |
+| --------------- | -------------------------------------------------------------------------------------------------------------- |
+| **hero**        | Block-letter banner, Rex the hexapod in voxels, the headline and one call to action                            |
+| **01 shipping** | Live products with real screenshots: Hinata Farm, Who Gets a Card, REEF64, G22, Rex, Desloper, Age of Potatoes |
+| **02 work**     | Career as a `git log`: roles and outcomes, PepsiCo named                                                       |
+| **03 projects** | An editor-style explorer: a `tree` of the other open-source repos                                              |
 
 <details>
 <summary><b>See the whole page</b></summary>

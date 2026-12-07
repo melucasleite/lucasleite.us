@@ -59,6 +59,15 @@ export const LIVE: Live[] = [
     tags: ["pixel art", "habit game", "ios", "built for hipaa"],
   },
   {
+    name: "Who Gets a Card",
+    kinds: ["web"],
+    url: "https://whogetsacard.com",
+    shot: "/shots/whogetsacard.jpg",
+    blurb:
+      "A free address book for holiday cards. Keep everyone's address, tick who gets a card this year, and print the envelopes the way each country writes them: CEP before the city for São Paulo, ZIP last for Brooklyn. Friends fill in their own address through a link in their language.",
+    tags: ["next.js", "supabase", "address formats", "print css"],
+  },
+  {
     name: "REEF64",
     kinds: ["ai", "hardware", "mobile", "web"],
     url: "https://www.reef64.com",
@@ -162,6 +171,18 @@ export const REPOS: Repo[] = [
     blurb:
       "Desloper scores how generic an AI-written landing page is against eight principles, with deterministic detectors plus a model judge, then hands you a fix prompt built from the findings you keep.",
     tags: ["typescript", "next.js", "playwright", "vitest"],
+  },
+  {
+    name: "whogetsacard",
+    kinds: ["web"],
+    title: "Who Gets a Card",
+    url: GH + "whogetsacard",
+    site: "https://whogetsacard.com",
+    shot: "/shots/whogetsacard.jpg",
+    fresh: true,
+    blurb:
+      "The source behind whogetsacard.com: an address formatter for 252 countries and territories with no dependencies, envelopes printed with plain CSS, and address request pages in 21 languages.",
+    tags: ["typescript", "next.js", "supabase", "vitest"],
   },
   {
     name: "ita",
