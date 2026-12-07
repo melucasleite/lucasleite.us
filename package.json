@@ -12,7 +12,7 @@
     "@vercel/analytics": "^2.0.1",
     "marked": "^18.1.1",
     "marked-gfm-heading-id": "^4.1.4",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "sanitize-html": "^2.18.1"
@@ -23,7 +23,7 @@
     "@types/react-dom": "^19",
     "@types/sanitize-html": "^2.16.2",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "typescript": "^5"
   },
   "packageManager": "yarn@1.22.22"
